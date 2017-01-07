@@ -32,7 +32,7 @@ If you leave Vin constant (5V) and R1 stays the same (e.g. 100 Ohms), but R2's v
 ![Voltage Division Function](https://upload.wikimedia.org/math/4/1/5/415e91d513b35ad4092e9c5eb59980f0.png)
 
 If we plot out this function given Vin is 5V and R1 is 100 ohms, Vout will change as follows:
-![Vout Plot](https://github.com/borq79/cs.edu/blob/master/photoresistors/images/vout_graph.png)
+![Vout Plot](https://github.com/borq79/cs.edu/blob/master/projects/arduino/photoresistors/images/vout_graph.png)
 
 
 ## Simple Circuit - Reflect the Intensity of Light via an LED
@@ -53,11 +53,11 @@ This example will drive an LED via the PWM to reflect the voltage across the pho
 ### Wiring the Circuit
 This schematic shows you how to wire up the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Also note that the Anode (positive) leg/post/pin of the LED is the longer leg/post/pin of the LED. Sometimes there is a flat side to the LED which helps denote the cathode (negative) leg/post/pin of the LED. You always want to attach the anode (positive) leg/post/pin of the LED to the power rail (5V) and the cathode to ground (GND). In all scenarios you will want to place a resistor (the 1K) in series with the LED to avoid damaging the LED and/or Arduino. The larger resistor you use the dimmer the LED will be. You can experiment with different resistor values and see how they change the LED brightness. In this example, use the 10K resistor in series with the photoresistor.
 
-[[https://github.com/borq79/cs.edu/blob/master/photoresistors/images/photoresistor_nopcb_diagram.png]]
+[[https://github.com/borq79/cs.edu/blob/master/projects/arduino/photoresistors/images/photoresistor_nopcb_diagram.png]]
 
 ### Programming the Arduino
 The following code is what you use to drive this circuit:
-[Photoresistor Example](https://github.com/borq79/cs.edu/blob/master/photoresistors/pcb_photoresistor_example/pcb_photoresistor_example.ino)
+[Photoresistor Example](https://github.com/borq79/cs.edu/blob/master/projects/arduino/photoresistors/pcb_photoresistor_example/pcb_photoresistor_example.ino)
 
 ## Build a Light Monitor out of an LED array
 This example is an amplified version of the previous example. Rather than drive just one LED, this example will drive a series of 5 LEDs. The LEDs are each attached to a different PWM so that as the light gets brighter we can vary the brightness of the LEDs. When the room is totally dark all 5 LEDs will be off. As the light increases the first LED will begin to get brighter until is 100%, then the second LED will start to increase, etc. until all 5 LEDs are bright. Since the input range is 0 - 1023 we have to divide the values up into 5 ranges. Each LED will have one of the smaller ranges assigned to it.
@@ -77,11 +77,11 @@ This example is an amplified version of the previous example. Rather than drive 
 ### Wiring The Circuit
 This schematic shows you how to wire up the LEDs and Photoresistor using a breadboard and the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Similar to the circuit in the previous example you will want to place a resistor in series with all the LEDs so they are not damaged. In this example, use the 10K resistor in series with the photoresistor.
 
-[[https://github.com/borq79/cs.edu/blob/master/photoresistors/images/photoresistor_nopcb_led_array_diagram.png]]
+[[https://github.com/borq79/cs.edu/blob/master/projects/arduino/photoresistors/images/photoresistor_nopcb_led_array_diagram.png]]
 
 ### Programming the Arduino
 The following code is what you use to drive this circuit:
-[Photoresistor LED Array Example](https://github.com/borq79/cs.edu/blob/master/photoresistors/pcb_photoresistor_led_array_example/pcb_photoresistor_led_array_example.ino)
+[Photoresistor LED Array Example](https://github.com/borq79/cs.edu/blob/master/projects/arduino/photoresistors/pcb_photoresistor_led_array_example/pcb_photoresistor_led_array_example.ino)
 
 ## Using a Photoresistor Module
 If you want to make more of a 'trip sensor' or a 'light sensor' setup you can invest in one or two photoresistor modules that allow you to either read an analog output of the light resistance or a digital output that indicates if the room is either bright or dark. You are able to adjust the threshold for bright and dark with the screw on the top of the module. When the module is combined with a [strong laser diode](http://www.dxsoul.com/product/150mw-red-dot-laser-diode-module-901154145#.VtxXl5MrLfA) it can be used as a 'trip sensor'. If the beam is directed at the photoresistor then anytime the beam is interrupted the photoresistor will increase in resistance and this can be detected on either the analog or digital pin. This same setup can be done with just the photoresistor (and no module) but the digital output makes this much easier.

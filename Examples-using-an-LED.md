@@ -20,15 +20,15 @@ This example is about as simple as you can get for the Arduino. You don't even n
 ### Wiring the Circuit
 This schematic shows you how to wire up the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Also note that the Anode (positive) leg/post/pin of the LED is the longer leg/post/pin of the LED. Sometimes there is a flat side to the LED which helps denote the cathode (negative) leg/post/pin of the LED. You always want to attach the anode (positive) leg/post/pin of the LED to the power rail (5V) and the cathode to ground (GND). In all scenarios you will want to place a resistor in series with the LED to avoid damaging the LED and/or Arduino. The larger resistor you use the dimmer the LED will be. You can experiment with different resistor values and see how they change the LED brightness.
 
-[[https://github.com/borq79/cs.edu/blob/master/leds/images/basic_led_wiring_diagram.png]]
+[[https://github.com/borq79/cs.edu/blob/master/projects/arduino/leds/images/basic_led_wiring_diagram.png]]
 
 These photos show an actual Arduino wired up for additional details on where the LED and resistor is placed. In these two examples you can see that the LED in the first image is much brighter. That is because the resistor value is lower than in the second photo below, where the resistance is much higher.
 
 Lower Resistor Value
-[[https://github.com/borq79/cs.edu/blob/master/leds/images/basic_led_wiring_photo_lower_resistence.jpg]]
+[[https://github.com/borq79/cs.edu/blob/master/projects/arduino/leds/images/basic_led_wiring_photo_lower_resistence.jpg]]
 
 Higher Resistor Value
-[[https://github.com/borq79/cs.edu/blob/master/leds/images/basic_led_wiring_photo_higher_resistence.jpg]]
+[[https://github.com/borq79/cs.edu/blob/master/projects/arduino/leds/images/basic_led_wiring_photo_higher_resistence.jpg]]
 
 ## Blink an LED at a Constant Rate
 If you want to do something other than just turn the LED on when the Arduino has power, you will need to wire the circuit up a little different. This time you will use one of the digital pins as an output (remember the Arduino can configure some pins as input or output). When the LED anode post is wired to the digital output pin of the Arduino you can then control when the LED is on (pin is driven HIGH) and when the LED is off (pin is driven LOW).
@@ -36,22 +36,22 @@ If you want to do something other than just turn the LED on when the Arduino has
 ### Wiring The Circuit
 This schematic shows you how to wire up the LED using a breadboard and the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Similar to the circuit in the previous example you will want to place a resistor in series with the LED.
 
-[[https://github.com/borq79/cs.edu/blob/master/leds/images/simple_blink_led_wiring_digram.png]]
+[[https://github.com/borq79/cs.edu/blob/master/projects/arduino/leds/images/simple_blink_led_wiring_digram.png]]
 
 This photo shows an actual Arduino wired up for additional details on where the LED and resistor is placed.  
 
 Wiring Photo
-[[https://github.com/borq79/cs.edu/blob/master/leds/images/simple_blink_led_wiring_photo.jpg]]
+[[https://github.com/borq79/cs.edu/blob/master/projects/arduino/leds/images/simple_blink_led_wiring_photo.jpg]]
 
 Wiring Photo - Up Close
-[[https://github.com/borq79/cs.edu/blob/master/leds/images/simple_blink_led_wiring_up_close_photo.jpg]]
+[[https://github.com/borq79/cs.edu/blob/master/projects/arduino/leds/images/simple_blink_led_wiring_up_close_photo.jpg]]
 
 ### Programming the Arduino
 After you have the circuit wired up according to the diagrams above, you can load the following sketch, which will drive pin #3 HIGH and LOW with a one second delay between each write to blink the LED.
 
-[[Simple LED Blink Arduino Sketch|https://github.com/borq79/cs.edu/blob/master/leds/simple_blink/simple_blink.ino]]
+[[Simple LED Blink Arduino Sketch|https://github.com/borq79/cs.edu/blob/master/projects/arduino/leds/simple_blink/simple_blink.ino]]
 
 ## Slow fading of an LED Using the PWM
 Leaving the LED wired up the same as it was for the blinking example (previous example), you only need to load the following sketch to drive pin #3 as a PWM. The program will adjust the duty cycle of the PWM over the course of 10 seconds (higher for 5 seconds and then lower). By adjusting the PWM duty cycle the LED will adjust in brightness accordingly.
 
-[[LED Fade Sketch|https://github.com/borq79/cs.edu/blob/master/leds/pwm_fade/pwm_fade.ino]]
+[[LED Fade Sketch|https://github.com/borq79/cs.edu/blob/master/projects/arduino/leds/pwm_fade/pwm_fade.ino]]
