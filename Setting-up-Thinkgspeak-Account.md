@@ -6,13 +6,19 @@ This page shows you how to setup the ThingSpeak account for the Cary Area Public
 1. Click 'Sign Up' in the upper right corner
 [[https://github.com/borq79/cs.edu/blob/master/wiki/images/thingspeak/thingspeak_signup.png]]
 1. Click 'Create Account' in the bottom left of the window
+[[https://github.com/borq79/cs.edu/blob/master/wiki/images/thingspeak/thingspeak_mathworks_create.png]]
 1. Create a Mathworks account - Note, you will have to verify your email
 1. Login into the ThingSpeak site using your new Mathworks account
 1. Go to Channels -> My Channels
 1. Click on 'New Channel'
+[[https://github.com/borq79/cs.edu/blob/master/wiki/images/thingspeak/thingspeak_new_channel.png]]
     1. Enter the name 'diyweather'
     1. Enter the description - your choice
     1. Enter the four fields, temp, humidity, pressure, and brightness
+    [[https://github.com/borq79/cs.edu/blob/master/wiki/images/thingspeak/thingspeak_configure_channel.png]]
 1. Click 'Save Channel' at the bottom of the page
+[[https://github.com/borq79/cs.edu/blob/master/wiki/images/thingspeak/thingspeak_save_channel.png]]
 1. Verify that there are four graph panels, one for each field
+[[https://github.com/borq79/cs.edu/blob/master/wiki/images/thingspeak/thingspeak_channel_stats.png]]
 1. Go to the 'API Keys' tab and verify that there is a Write and Read API Key. These will be needed in the second Session when we test our weather station
+[[https://github.com/borq79/cs.edu/blob/master/wiki/images/thingspeak/thingspeak_api_keys.png]]
