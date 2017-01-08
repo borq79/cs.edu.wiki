@@ -28,5 +28,5 @@ In this session we will focus on the basics of soldering, getting to know the va
 
 
 ## Homework
-NOTE: For those with multiple children in the course, you don't need to setup multiple accounts. You can simply just create a channel per child. Just be sure to use the same field names for each channel.
+*NOTE*: For those with multiple children in the course, you don't need to setup multiple accounts. You can simply just create a channel per child. Just be sure to use the same field names for each channel.
 * [[Setup a Thingspeak Account|https://github.com/borq79/cs.edu/wiki/Setting-up-Thinkgspeak-Account]]
