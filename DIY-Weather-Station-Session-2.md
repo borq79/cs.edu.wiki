@@ -11,4 +11,4 @@ In this session we will focus on :
 * [[Session Two PowerPoint Presentation|https://github.com/borq79/cs.edu/blob/master/projects/nodemcu/diy_weather/materials/PresentationSessionTwo.pptx]]
 
 ## Wire Up
-* [[Breadboard|https://github.com/borq79/cs.edu/blob/master/wiki/images/diy_weather_station/weatherwireup.png]]
+* [[https://github.com/borq79/cs.edu/blob/master/wiki/images/diy_weather_station/weatherwireup.png]]
