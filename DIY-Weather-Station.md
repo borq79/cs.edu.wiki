@@ -22,7 +22,7 @@ The DIY Weather Station is a standard introductory project, but it provides a go
 * Build a functional weather station that can be monitored from the internet
 
 ## Course Plan - Subject to Change
-*	[[[Session 1|DIY-Weather-Station-Session-1]]– January 5th
+*	[[Session 1|DIY-Weather-Station-Session-1]]– January 5th
     *	Introduction
     *	Safety Overview
     *	How to Solder
