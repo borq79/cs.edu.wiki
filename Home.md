@@ -14,6 +14,10 @@ This repo is used in conjunction with the [[Cary Area Computer Science Education
         * [[Session 1 Homework - Setting up a Thingspeak Account|Setting-up-Thinkgspeak-Account]]
         *NOTE*: For those with multiple children in the course, you don't need to setup multiple accounts. You can simply just create a channel per child. Just be sure to use the same field names for each channel.
     * [[Session 2|DIY-Weather-Station-Session-2]]
+* NodeMCU
+    * [[Flashing Firmware|https://nodemcu.readthedocs.io/en/master/en/flash/]]
+    * [[Uploading Code|https://nodemcu.readthedocs.io/en/master/en/upload/]]
+    * [[Interfacing with BME280|https://nodemcu.readthedocs.io/en/master/en/modules/bme280/]]
 * Arudino Basics
     * [[Arduino Overview|Arduino-Overview]]
     * [[Examples Using an LED|Examples-using-an-LED]]
