@@ -21,6 +21,27 @@ The DIY Weather Station is a standard introductory project, but it provides a go
 * Learn how to integrate components and sensors into a single application
 * Build a functional weather station that can be monitored from the internet
 
+## Course Plan - Subject to Change
+*	[[[Session 1|DIY-Weather-Station-Session-1]]– January 5th
+    *	Introduction
+    *	Safety Overview
+    *	How to Solder
+    *	Solder up BME/BMP280
+*	[[Session 2|DIY-Weather-Station-Session-2]] – January 19th
+    *	Schematics
+    *	Breadboard wire up Test
+    *	Configure NodeMCU modules
+    *	Thingspeak accounts
+*	Session 3 – February 2nd
+    *	How to solder review
+    *	DC Socket Assembly
+    *	Solder headers
+*	Session 4 – February 16th
+    *	PCB wiring
+*	Session 5 – March 2nd
+   *	Final assembly and test
+   *	Review
+
 ## Hazards and Warnings
 The following are some hazards you will encounter in the sessions:
 * Drilling

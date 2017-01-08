@@ -5,7 +5,7 @@ In this session we will focus on the basics of soldering, getting to know the va
 * [[Session One PowerPoint Presentation|https://github.com/borq79/cs.edu/blob/master/projects/nodemcu/diy_weather/materials/PresentationSessionOne.pptx]]
 
 ## Parts List
-* Altoids Tin
+* [[Altoids Tin|https://www.amazon.com/Altoids-Mints-Peppermint-1-76-Ounce/dp/B00IDQXK1E/ref=sr_1_6_s_it?ie=UTF8&qid=1483845915&sr=1-6&keywords=altoids]]
 * [[1 Photo Resistor|https://www.amazon.com/goeasybuy-Sensitive-Resistor-Photoresistor-Optoresistor/dp/B01CGCNO34/ref=sr_1_2?ie=UTF8&qid=1478964210&sr=8-2&keywords=photo+resistors]]
 
 * [[1 51k Resistor|https://www.amazon.com/E-Projects-100EP51451K0-51k-Resistors-Pack/dp/B0185FHLH6/ref=sr_1_1?ie=UTF8&qid=1478964319&sr=8-1&keywords=51k+resistor]]
@@ -27,28 +27,6 @@ In this session we will focus on the basics of soldering, getting to know the va
 * [[1 40x1 Female Header|https://www.amazon.com/gp/product/B00899WQ6U/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 
 
-## Course Plan - Subject to Change
-
-*	Day 1 – January 5th
-    *	Introduction
-    *	Safety Overview
-    *	How to Solder
-    *	Solder up BME/BMP280
-*	Day 2 – January 19th
-    *	Schematics
-    *	Breadboard wire up Test
-    *	Configure NodeMCU modules
-    *	Thingspeak accounts
-*	Day 3 – February 2nd
-    *	How to solder review
-    *	DC Socket Assembly
-    *	Solder headers
-*	Day 4 – February 16th
-    *	PCB wiring
-*	Day 5 – March 2nd
-   *	Final assembly and test
-   *	Review
-
 ## Homework
 Homework
-    * [[Setup a Thingspeak Account|https://github.com/borq79/cs.edu/wiki/Setting-up-Thinkgspeak-Account]]
+* [[Setup a Thingspeak Account|https://github.com/borq79/cs.edu/wiki/Setting-up-Thinkgspeak-Account]]
