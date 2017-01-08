@@ -9,10 +9,10 @@ This repo is used in conjunction with the [[Cary Area Computer Science Education
 
 ## Repo Table of Contents
 * DIY Weather Station
-    * [[Overview||DIY-Weather-Station]]
-    * [[Session 1||DIY-Weather-Station-Session-1]]
+    * [[Overview|DIY-Weather-Station]]
+    * [[Session 1|DIY-Weather-Station-Session-1]]
         * [[Session 1 Homework - Setting up a Thingspeak Account|Setting-up-Thinkgspeak-Account]]
-    * [[Session 1||DIY-Weather-Station-Session-1]]
+    * [[Session 2|DIY-Weather-Station-Session-2]]
 * Arudino Basics
     * [[Arduino Overview|Arduino-Overview]]
     * [[Examples Using an LED|Examples-using-an-LED]]
