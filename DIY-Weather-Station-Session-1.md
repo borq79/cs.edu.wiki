@@ -24,9 +24,9 @@ In this session we will focus on the basics of soldering, getting to know the va
 
 * [[1 NodeMCU |https://www.amazon.com/gp/product/B010O1G1ES/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1]]
 
-* [[1 40x1 Female Header|https://www.amazon.com/gp/product/B00899WQ6U/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
+* [[1 1x40 Pin 2.54mm Pitch Straight Single Row PCB Female Header|https://www.amazon.com/gp/product/B00899WQ6U/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 
 
 ## Homework
-Homework
+NOTE: For those with multiple children in the course, you don't need to setup multiple accounts. You can simply just create a channel per child. Just be sure to use the same field names for each channel.
 * [[Setup a Thingspeak Account|https://github.com/borq79/cs.edu/wiki/Setting-up-Thinkgspeak-Account]]
