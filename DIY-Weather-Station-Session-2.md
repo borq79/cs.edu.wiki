@@ -22,11 +22,6 @@ In this session we will focus on :
 * Optional 9V Battery and 9V clip
 
 ## Wire Up
-### With 4-pin BME280 and power from the USB Cable
-* [[https://github.com/borq79/cs.edu/blob/master/wiki/images/diy_weather_station/weatherwireup_4pinbme_nobattery.png]]
-
-### With 4-pin BME280 and power from 9V Battery
-* [[https://github.com/borq79/cs.edu/blob/master/wiki/images/diy_weather_station/weatherwireup_4pinbme_battery.png]]
-
-### With 6-pin BME280 variant and power from the USB Cable
-* [[https://github.com/borq79/cs.edu/blob/master/wiki/images/diy_weather_station/weatherwireup_6pinbme_nobattery.png]]
+* [[With 4-pin BME280 and power from the USB Cable|DIY-Weather-Station-Session-2-Wire-Up-4-Pin]]
+* [[With 4-pin BME280 and power from 9V Battery|DIY-Weather-Station-Session-2-Wire-Up-4-Pin-Battery]]
+* [[With 6-pin BME280 variant and power from the USB Cable|DIY-Weather-Station-Session-2-Wire-Up-6-Pin]]
