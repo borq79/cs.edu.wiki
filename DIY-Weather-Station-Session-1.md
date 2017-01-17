@@ -10,7 +10,7 @@ In this session we will focus on the basics of soldering, getting to know the va
 
 * [[1 51k Resistor|https://www.amazon.com/E-Projects-100EP51451K0-51k-Resistors-Pack/dp/B0185FHLH6/ref=sr_1_1?ie=UTF8&qid=1478964319&sr=8-1&keywords=51k+resistor]]
 
-* [[1 5x7 PCB Board|https://www.amazon.com/20Pcs-Electronic-Single-Copper-Prototyping/dp/B00NQ32KHE/ref=sr_1_5?ie=UTF8&qid=1478963865&sr=8-5&keywords=pcb+board+5cm]]
+* [[1 5x7 PCB Board|https://www.amazon.com/gp/product/B01IONQQ3Y/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 
 * [[8 PCB Standoffs|https://www.amazon.com/gp/product/B00X7BY1D6/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1]]
 
