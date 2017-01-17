@@ -16,10 +16,10 @@ In the [[NodeMCU Overview|NodeMCU-Overview]], we learned that the NodeMCU is bas
 [[https://cdn.sparkfun.com/assets/learn_tutorials/3/6/5/arduino-board-install.png]]
 1. Now that the board is installed, go to *Tools->Boards* and select *NodeMCU 1.0 (ESP-12E Module)*
 1. Ensure that the settings for the port, etc. are as depicted in this image:
-[[ttps://github.com/borq79/cs.edu/blob/master/wiki/images/nodemcu/arduino_ide_board_settings.png]]
+[[https://github.com/borq79/cs.edu/blob/master/wiki/images/nodemcu/arduino_ide_board_settings.png]]
 1. Now create a sketch called HelloWorld and paste the following:
 
-  ```c_cpp
+  ```arduino
   #include <Arduino.h>
   #include <SoftwareSerial.h>
 
