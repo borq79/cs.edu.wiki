@@ -1,7 +1,7 @@
 ## Introduction
 This shows you how to wire up the weather station on a Breadboard so that you can test the parts and software integration before soldering it to the PCB. This is similar to the wire up as the [[4-pin BME280 and power from the USB Cable|DIY-Weather-Station-Session-2-Wire-Up-4-Pin]] but the power source is via a 9V Battery.
 
-*Note* Power is supplied via the 9V battery. Don't have the 9V battery hooked up while programming NodeMCU.
+**Note** Power is supplied via the 9V battery. Don't have the 9V battery hooked up while programming NodeMCU.
 
 [[See Session 2|DIY-Weather-Station-Session-2]]) for the parts list.
 
@@ -26,4 +26,4 @@ This shows you how to wire up the weather station on a Breadboard so that you ca
 1. Run the + rail to J:1 (Vin pin) to power the NodeMCU
 1. Run the - rail to J:2 (Gnd pin) to ground the NodeMCU
 
-*Note* Power is supplied via the 9V battery. Don't have the 9V battery hooked up while programming NodeMCU.
+**Note** Power is supplied via the 9V battery. Don't have the 9V battery hooked up while programming NodeMCU.

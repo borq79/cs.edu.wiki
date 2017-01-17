@@ -17,10 +17,10 @@ This repo is used in conjunction with the [[Cary Area Computer Science Education
     * [[Session 3 - Wiring Up the Weather Station|DIY-Weather-Station-Session-3]]
     * [[Session 4 - Soldering the Weather Station|DIY-Weather-Station-Session-4]]
     * [[Session 5 - Final Assembly and Review|DIY-Weather-Station-Session-2]]
-* NodeMCU
-    * Using the Arduino Framework and IDE
-    * Using the Arduino Framework and PlatformIO
-    * Using the Lua Programming Language
+* [[NodeMCU|NodeMCU-Overview]]
+    * [[Using the Arduino Framework and IDE|NodeMCU-Arduino-Framework-Arduino-IDE]]
+    * [[Using the Arduino Framework and PlatformIO|NodeMCU-Arduino-Framework-PlatformIO]]
+    * [[Using the Lua Programming Language|Lua-Programming-Language]]
         * [[Flashing Firmware|https://nodemcu.readthedocs.io/en/master/en/flash/]]
         * [[Uploading Code|https://nodemcu.readthedocs.io/en/master/en/upload/]]
         * [[Interfacing with BME280|https://nodemcu.readthedocs.io/en/master/en/modules/bme280/]]
