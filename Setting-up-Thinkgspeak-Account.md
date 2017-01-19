@@ -2,6 +2,14 @@
 
 This page shows you how to setup the ThingSpeak account for the Cary Area Public Library DIY Weather Station project. The ThingSpeak site will be used to host the graphs for our weather station. Once your weather station is powered on it will report the data (temperature, humidity, light intensity, and barometric pressure) to the ThingSpeak site via HTTP. Note that the data will be sent in an insecure manner, but will not contain any sensitive data other than your ThingSpeak API key and channel ID. Keep this in mind if you ever decide to change what is sent to the site. You may need to update the code to use HTTPS instead.
 
+ThinkSpeak doesn't charge anything for the [[free tier|https://thingspeak.com/prices]]. At the time of creating this their free tier allows:
+* Free for small non-commercial projects and for evaluation of the service
+* 3 million messages/year (~8,200/day - Based on constant update rate)
+* Message update interval limit - Every 15 seconds
+* Compute Timeout is 20 seconds
+
+Based on our application, a single device should send approx. 525,600 messages/year.
+
 1. Go to the [[ThingSpeak|https://thingspeak.com/]] site
 1. Click 'Sign Up' in the upper right corner
 [[https://github.com/borq79/cs.edu/blob/master/wiki/images/thingspeak/thingspeak_signup.png]]

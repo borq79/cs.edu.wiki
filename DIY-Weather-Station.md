@@ -10,8 +10,12 @@ The DIY Weather Station is a standard introductory project, but it provides a go
 * Sends data to thingspeak
 * Hosts web server for configuration
 
+### The Weather Station
 [[https://github.com/borq79/cs.edu/blob/master/wiki/images/diy_weather_station/weatherstationfar.jpg]]
 [[https://github.com/borq79/cs.edu/blob/master/wiki/images/diy_weather_station/weatherstationclose.jpg]]
+
+### Integration with Blynk.cc and ThingSpeak
+[[https://github.com/borq79/cs.edu/blob/master/wiki/images/diy_weather_station/blynk_app_screenshot.png]]
 
 ## Goals of Sessions
 * Learn how to program the NodeMCU
