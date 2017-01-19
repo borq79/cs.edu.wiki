@@ -4,7 +4,7 @@ This page shows you how to setup the [[Blynk|http://docs.blynk.cc/]] account for
 
 
 
-[[https://github.com/borq79/cs.edu/blob/master/wiki/images/diy_weather_station/blynk_app_screenshot.png]]
+[[https://github.com/borq79/diy_weather_station/tree/master/materials/images/blynk_app_screenshot.png]]
 
 
 1. Go to the [[Blynk Site|http://www.blynk.cc/getting-started]]
