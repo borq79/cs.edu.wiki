@@ -67,13 +67,13 @@ The Blynk library is not included with the Arduino IDE so it has to be downloade
 1. Create a folder named 'data' in the projects/nodemcu/diy_weather/source/weather/ directory
 1. Create a file called weather.ini in the newly created projects/nodemcu/diy_weather/source/weather/data directory
 1. Open the weather.ini file in an editor and add the following lines, setting the respective values. Leave the Wifi password blank if there isn't one (e.g. open wifi)
-  ```ini
-  ssid:SSID_FOR_YOUR_WIFI
-  wifipassword:YOUR_WIFI_PASSWORD
-  thingspeakapikey:YOUR_THINGSPEAK_API_KEY
-  thingspeakchannelid:YOUR_THINGSPEAK_CHANNEL_ID
-  blynkapikey:YOUR_BLYNK_API_KEY
-  ```
+```ini
+ssid:SSID_FOR_YOUR_WIFI
+wifipassword:YOUR_WIFI_PASSWORD
+thingspeakapikey:YOUR_THINGSPEAK_API_KEY
+thingspeakchannelid:YOUR_THINGSPEAK_CHANNEL_ID
+blynkapikey:YOUR_BLYNK_API_KEY
+```
 1. Go to **Tools->ESP8266 Sketch Data Upload**
 The file should be written to the NodeMCU in /weather.ini
 
