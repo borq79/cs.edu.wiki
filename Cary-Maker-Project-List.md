@@ -10,7 +10,7 @@
 
 [[Plant Emoji Moisture Sensor|https://github.com/borq79/cs.edu/tree/master/projects/arduino/plant_emoji]]
 
-[[Traffic Light|http://www.makeuseof.com/tag/how-to-make-a-simple-arduino-alarm-system/]]
+[[Traffic Light|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
 
 [[Heart Monitor|http://www.instructables.com/id/Arduino-Heart-Rate-Monitor/]]
 
