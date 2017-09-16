@@ -1,6 +1,6 @@
 # Cary Library Maker Projects
 
-[[Wobbler Bot]]
+[[Wobbler Bot|http://www.instructables.com/id/Simple-Bots-Wobbler/]]
 
 [[Simple Alarm System|https://github.com/borq79/cs.edu/tree/master/projects/arduino/simple_alarm_system]]
 
@@ -31,3 +31,7 @@
 [[Fidget Spinner Revolution Counter|https://create.arduino.cc/projecthub/andriy-baranov/fidget-spinner-rpm-counter-253ac0?ref=platform&ref_id=424_recent___&offset=4]]
 
 [[Color Detector|https://blog.arduino.cc/2017/08/30/rgb-led-color-detector/]]
+
+[[Paper Circuits|https://www.makerspaces.com/paper-circuits/]]
+
+[[Little Bits Inch Worm|https://www.makerspaces.com/makerspace-ideas/]]
