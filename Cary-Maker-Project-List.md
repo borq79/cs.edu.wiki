@@ -4,7 +4,7 @@
 
 * [[Simple Alarm System - 1.5/5 - $20|https://github.com/borq79/cs.edu/tree/master/projects/arduino/simple_alarm_system]]
 
-* [[Weather Station - 3.5/5 - ~$20|https://github.com/borq79/diy_weather_station/wiki]]
+* [[Weather Station - 4/5 - ~$20|https://github.com/borq79/diy_weather_station/wiki]]
 
 * [[E.M.I.L.Y - 2/5 - $12|https://github.com/borq79/cs.edu/tree/master/projects/arduino/emily]]
 
@@ -14,7 +14,7 @@
 
 * [[Heart Monitor - 2/5 - $15|http://www.instructables.com/id/Arduino-Heart-Rate-Monitor/]]
 
-* [[Acrylic LED Sign|https://learn.adafruit.com/led-acrylic-sign]]
+* [[Acrylic LED Sign - 4/5 - ~$40|https://learn.adafruit.com/led-acrylic-sign]]
 
 * [[MintySynth Kit - 4/5 - $34.95|https://www.adafruit.com/product/2648?gclid=COj1_aWLitYCFYm4wAod4YkCMQ]]
 
@@ -28,7 +28,7 @@
 
 * [[Light Synth - 2.5/5 - $29.95|https://www.adafruit.com/product/2602]]
 
-* [[Fidget Spinner Revolution Counter|https://create.arduino.cc/projecthub/andriy-baranov/fidget-spinner-rpm-counter-253ac0?ref=platform&ref_id=424_recent___&offset=4]]
+* [[Fidget Spinner Revolution Counter - 2/5 - $20|https://create.arduino.cc/projecthub/andriy-baranov/fidget-spinner-rpm-counter-253ac0?ref=platform&ref_id=424_recent___&offset=4]]
 
 * [[Color Detector - 2/5 - $12|https://blog.arduino.cc/2017/08/30/rgb-led-color-detector/]]
 
