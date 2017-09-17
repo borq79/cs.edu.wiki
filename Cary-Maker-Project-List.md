@@ -32,7 +32,7 @@
 
 * [[Light Synth - 2.5/5 - $29.95|https://www.adafruit.com/product/2602]]
 
-*[[MintyBoost Kit - 2.5/5 - $19.50|https://www.adafruit.com/product/14]]
+* [[MintyBoost Kit - 2.5/5 - $19.50|https://www.adafruit.com/product/14]]
 
 ## Intermediate++
 * [[Mini Strandbeest - 3/5 - $49.95|https://www.adafruit.com/product/1835]]
