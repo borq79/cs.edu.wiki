@@ -43,8 +43,8 @@
 
 * [[Watch Kit - $59.95|https://www.adafruit.com/product/950?gclid=COeXwI2zjNYCFdG1wAodKrIL0Q]]
 
-* [[Weather Station - 4/5 - ~$20|https://github.com/borq79/diy_weather_station/wiki]]
+* [[Weather Station - ~$20|https://github.com/borq79/diy_weather_station/wiki]]
 
-* [[Acrylic LED Sign - 4/5 - ~$40|https://learn.adafruit.com/led-acrylic-sign]]
+* [[Acrylic LED Sign - ~$40|https://learn.adafruit.com/led-acrylic-sign]]
 
-* [[MintySynth Kit - 4/5 - $34.95|https://www.adafruit.com/product/2648?gclid=COj1_aWLitYCFYm4wAod4YkCMQ]]
+* [[MintySynth Kit - $34.95|https://www.adafruit.com/product/2648?gclid=COj1_aWLitYCFYm4wAod4YkCMQ]]
