@@ -7,7 +7,7 @@
 
 * [[Simple Alarm System -  $20|https://github.com/borq79/cs.edu/tree/master/projects/arduino/simple_alarm_system]]
 
-* [[Game of Simon - $15]]
+* [[Game of Simon - $20 | https://github.com/borq79/cs.edu/tree/master/projects/arduino/game_of_simon]]
 
 * [[Traffic Light - $12|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
 
