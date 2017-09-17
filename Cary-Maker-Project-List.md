@@ -12,6 +12,10 @@
 * [[Traffic Light - 1/5 - $12|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
 
 ## Intermediate
+* [[Drawdio kit - 2/5 - $17.50|https://www.adafruit.com/product/124]]
+
+* [[Timesquare Watch - 2/5 - $$29.95|https://www.adafruit.com/product/1106]]
+
 * [[Wobbler Bot - 2/5 - ~$40|http://www.instructables.com/id/Simple-Bots-Wobbler/]]
 
 * [[E.M.I.L.Y - 2/5 - $12|https://github.com/borq79/cs.edu/tree/master/projects/arduino/emily]]
@@ -28,9 +32,11 @@
 
 * [[Light Synth - 2.5/5 - $29.95|https://www.adafruit.com/product/2602]]
 
-
+*[[MintyBoost Kit - 2.5/5 - $19.50|https://www.adafruit.com/product/14]]
 
 ## Intermediate++
+* [[Mini Strandbeest - 3/5 - $49.95|https://www.adafruit.com/product/1835]]
+
 * [[Gemma Starter Pack - $29 - 3/5|https://www.adafruit.com/product/1657]]
 
 * [[MiniPOV - 3/5 - $24.95|https://www.adafruit.com/product/1776]]
