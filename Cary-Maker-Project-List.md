@@ -1,37 +1,37 @@
 # Cary Library Maker Projects
 
-* [[Wobbler Bot|http://www.instructables.com/id/Simple-Bots-Wobbler/]]
+* [[Wobbler Bot - 2/5 - ~$40|http://www.instructables.com/id/Simple-Bots-Wobbler/]]
 
-* [[Simple Alarm System|https://github.com/borq79/cs.edu/tree/master/projects/arduino/simple_alarm_system]]
+* [[Simple Alarm System - 1.5/5 - $20|https://github.com/borq79/cs.edu/tree/master/projects/arduino/simple_alarm_system]]
 
-* [[Weather Station|https://github.com/borq79/diy_weather_station/wiki]]
+* [[Weather Station - 3.5/5 - ~$20|https://github.com/borq79/diy_weather_station/wiki]]
 
-* [[E.M.I.L.Y|https://github.com/borq79/cs.edu/tree/master/projects/arduino/emily]]
+* [[E.M.I.L.Y - 2/5 - $12|https://github.com/borq79/cs.edu/tree/master/projects/arduino/emily]]
 
-* [[Plant Emoji Moisture Sensor|https://github.com/borq79/cs.edu/tree/master/projects/arduino/plant_emoji]]
+* [[Plant Emoji Moisture Sensor - 2.5/5 - $38|https://github.com/borq79/cs.edu/tree/master/projects/arduino/plant_emoji]]
 
-* [[Traffic Light|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
+* [[Traffic Light - 1/5 - $12|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
 
-* [[Heart Monitor|http://www.instructables.com/id/Arduino-Heart-Rate-Monitor/]]
+* [[Heart Monitor - 2/5 - $15|http://www.instructables.com/id/Arduino-Heart-Rate-Monitor/]]
 
 * [[Acrylic LED Sign|https://learn.adafruit.com/led-acrylic-sign]]
 
-* [[Mini-Synth|https://www.adafruit.com/product/2648?gclid=COj1_aWLitYCFYm4wAod4YkCMQ]]
+* [[MintySynth Kit - 4/5 - $34.95|https://www.adafruit.com/product/2648?gclid=COj1_aWLitYCFYm4wAod4YkCMQ]]
 
-* [[Watch Kit|https://www.adafruit.com/product/950?gclid=COeXwI2zjNYCFdG1wAodKrIL0Q]]
+* [[Watch Kit - 3.5/5 - $59.95|https://www.adafruit.com/product/950?gclid=COeXwI2zjNYCFdG1wAodKrIL0Q]]
 
-* [[NeoPixels Starter Kit|https://www.adafruit.com/product/1657]]
+* [[Gemma Starter Pack - $29 - 3/5|https://www.adafruit.com/product/1657]]
 
-* [[MiniPOV|https://www.adafruit.com/product/1776]]
+* [[MiniPOV - 3/5 - $24.95|https://www.adafruit.com/product/1776]]
 
-* [[Calculator Kit|https://www.adafruit.com/product/1308]]
+* [[Calculator Kit - 2.5/5 - $43.95|https://www.adafruit.com/product/1308]]
 
-* [[Light Synth|https://www.adafruit.com/product/2602]]
+* [[Light Synth - 2.5/5 - $29.95|https://www.adafruit.com/product/2602]]
 
 * [[Fidget Spinner Revolution Counter|https://create.arduino.cc/projecthub/andriy-baranov/fidget-spinner-rpm-counter-253ac0?ref=platform&ref_id=424_recent___&offset=4]]
 
-* [[Color Detector|https://blog.arduino.cc/2017/08/30/rgb-led-color-detector/]]
+* [[Color Detector - 2/5 - $12|https://blog.arduino.cc/2017/08/30/rgb-led-color-detector/]]
 
-* [[Paper Circuits|https://www.makerspaces.com/paper-circuits/]]
+* [[Paper Circuits - 1/5 - $0|https://www.makerspaces.com/paper-circuits/]]
 
-* [[Little Bits Inch Worm|https://www.makerspaces.com/makerspace-projects-make-an-inchworm-using-littlebits/]]
+* [[Little Bits Inch Worm - 1/5 - This one isn't one you can take home unless you have your own little bits|https://www.makerspaces.com/makerspace-projects-make-an-inchworm-using-littlebits/]]
