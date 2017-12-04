@@ -7,6 +7,8 @@
 
 * [[Simple Alarm System -  $20|https://github.com/borq79/cs.edu/tree/master/projects/arduino/simple_alarm_system]]
 
+* [[Distance Meter - $20 | https://twitter.com/arduino/status/935616325103349760]]
+
 * [[Game of Simon - $20 | https://github.com/borq79/cs.edu/tree/master/projects/arduino/game_of_simon]]
 
 * [[Traffic Light - $12|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
@@ -33,6 +35,8 @@
 * [[Light Synth - $29.95|https://www.adafruit.com/product/2602]]
 
 * [[MintyBoost Kit - $19.50|https://www.adafruit.com/product/14]]
+
+* [[Light Box - | Light-Box-Overview]]
 
 ## Intermediate++
 * [[Mini Strandbeest - $24.19|https://www.amazon.com/Elenco-EDU-62221-Scientist-Strandbeest-Model/dp/B00E9DILBE/ref=sr_1_2?ie=UTF8&qid=1509041444&sr=8-2&keywords=strandbeest]]
