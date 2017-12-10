@@ -36,7 +36,7 @@
 
 * [[MintyBoost Kit - $19.50|https://www.adafruit.com/product/14]]
 
-* [[Light Box - | Light-Box-Overview]]
+* [[Light Box - ~$50| Light-Box-Overview]]
 
 ## Intermediate++
 * [[Mini Strandbeest - $24.19|https://www.amazon.com/Elenco-EDU-62221-Scientist-Strandbeest-Model/dp/B00E9DILBE/ref=sr_1_2?ie=UTF8&qid=1509041444&sr=8-2&keywords=strandbeest]]
