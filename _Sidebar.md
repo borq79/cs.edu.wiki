@@ -14,3 +14,7 @@
     * [[Project List|Cary-Maker-Project-List]]
     * [[Game of Simon|Game-of-Simon]]
     * [[Simple Alarm and Distance Meter|Simple-Alarm-Distance-Meter]]
+    * [[Light Box|Light-Box]]
+    * [[Plant Emoji|Plant-Emoji]]
+    * [[E.M.I.L.Y|Emily]]
+    * [[Arylic LED Sign|Acrylic-LED-Sign]]
