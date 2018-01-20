@@ -1,4 +1,38 @@
 # Simple Alarm and Distance Meter
-
-
 Borrowed From [[Here |https://www.makeuseof.com/tag/how-to-make-a-simple-arduino-alarm-system/]] and [[Here | https://twitter.com/arduino/status/935616325103349760]]
+
+<img src="https://cdn.makeuseof.com/wp-content/uploads/2013/08/led-rgb-test.jpg" width=400>
+
+This project allows you to start learning how to program the Arduino microcontroller. Upon completion of this project you should have some basic understanding of how to update the Arduino's programming and wire up a simple project. The Arduino kit used in this project allows you to easily transition to other projects on this page as several of them utilize the this kit.
+
+## Parts List
+* [[Arduino Kit and Breadboard | https://www.amazon.com/Smraza-Starter-Arduino-Breadboard-Acrylic/dp/B01LX65IK2/ref=sr_1_4?s=electronics&ie=UTF8&qid=1491432224&sr=1-4&keywords=arduino+breadboard+kit]]
+* [[1 1000F Capacitor | https://www.sparkfun.com/products/8982?_ga=1.3780793.801033408.1491430810]
+* 1 10K Ohm resistor - Part of Arduino Kit
+* [[1 Piezo Speaker | https://www.adafruit.com/product/160?gclid=CjwKEAjwq5LHBRCN0YLf9-GyywYSJAAhOw6mNTLudzQIozt9MEIaFC9oX3PyGt5Nx4d0WupYk-9wWxoCBp3w_wcB]]
+* [[SainSmart HC-SR04 Ranging Detector Mod Distance Sensor (Blue)	|	https://www.amazon.com/dp/B004U8TOE6?tag=mak041-20]]
+* [[10 LEDs from a WS2812B Individually Addressable LED Strip Light	$27.99 | https://www.amazon.com/gp/product/B00ZHB9M6A/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
+
+## Schematic
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/simple_alarm_system/alarm_schematic.png">
+
+## Code
+[[Arduino Source|https://github.com/borq79/cs.edu/blob/master/projects/arduino/simple_alarm_system/src/alarm/alarm.ino]]
+
+## Steps to Program
+1. Download the [[source code here|https://github.com/borq79/cs.edu/blob/master/projects/arduino/simple_alarm_system/src/alarm/alarm.ino]]
+1. Download the Library that controls the Distance Sensor [[Here|https://github.com/borq79/cs.edu/raw/master/projects/arduino/simple_alarm_system/src/alarm/lib/NewPing_v1.8.zip]]
+1. Download the Library that controls the Piezo [[Here|https://github.com/borq79/cs.edu/raw/master/projects/arduino/simple_alarm_system/src/alarm/lib/NewTone_v1.0.zip]]
+1. Import the two libraries into the Arduino IDE
+  1. Go to Sketch -> Include Library -> Add .ZIP Library...
+     <img crc="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_zip_library.png">
+  1. Select the zip file you downloaded in step 2
+  1. Repeat this step for the library downloaded in step 3
+1. Import the Adafruit NeoPixel Library into the Arduino IDE
+  1. Go to Sketch -> Include Library -> Manage Libraries...
+    <img src="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_standard_library.png">
+  1. Search for 'Adafruit Neopixel'
+  1. Select the 'Adafruit Neopixel' cell and then click install
+    <img src="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_standard_library_second_step.png">
+1. Compile the Source
+1. Send the Program to the Arduino
