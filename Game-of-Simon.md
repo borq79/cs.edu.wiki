@@ -18,7 +18,7 @@ If you want further details on every step or a deeper understanding of what is b
 ## Parts List
 * [[Arduino Kit and Breadboard | https://www.amazon.com/Smraza-Starter-Arduino-Breadboard-Acrylic/dp/B01LX65IK2/ref=sr_1_4?s=electronics&ie=UTF8&qid=1491432224&sr=1-4&keywords=arduino+breadboard+kit]]
 * [[1 Neo Pixel Strip with 8 LEDs | https://www.adafruit.com/product/1426]]
-* [[1 1000F Capacitor | https://www.sparkfun.com/products/8982?_ga=1.3780793.801033408.1491430810]
+* [[1 1000F Capacitor | https://www.sparkfun.com/products/8982?_ga=1.3780793.801033408.1491430810]]
 * 1 10K Ohm resistor - Part of Arduino Kit
 * [[3 Male-Female wires|https://www.amazon.com/gp/product/B01EV70C78/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 * [[4 small buttons | https://www.amazon.com/gp/product/B00R17XUFC/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
