@@ -13,3 +13,4 @@
 * Cary Library Maker
     * [[Project List|Cary-Maker-Project-List]]
     * [[Game of Simon|Game-of-Simon]]
+    * [[Simple Alarm and Distance Meter|Simple-Alarm-Distance-Meter]]
