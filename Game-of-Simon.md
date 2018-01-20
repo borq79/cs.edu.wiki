@@ -2,6 +2,12 @@
 
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/game_of_simon/materials/IMG_20160702_155640.jpg" width=400>
 
+Winning the game:
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sVB7iRL1Ry0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+Losing the game
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QzpD7PNOmH8" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
 This project allows you to build a classic game, the Game of Simon. This project also allows you to start learning how to program the Arduino microcontroller. Upon completion of this project you should have some basic understanding of how to update the Arduino's programming and wire up a simple project. The Arduino kit used in this project allows you to easily transition to other projects on this page as several of them utilize the this kit.
 
 ## Power Point Presentation

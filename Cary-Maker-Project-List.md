@@ -45,7 +45,7 @@ This project is very similar to the Simple Alarm System, but it adds a Nokia cel
 This project allows you to build a classic game, the Game of Simon. This project also allows you to start learning how to program the Arduino microcontroller. Upon completion of this project you should have some basic understanding of how to update the Arduino's programming and wire up a simple project. The Arduino kit used in this project allows you to easily transition to other projects on this page as several of them utilize the this kit.
 
 **Cost: ~ $20**<br/>
-[[Instructions | https://github.com/borq79/cs.edu/tree/master/projects/arduino/game_of_simon]]
+[[Instructions | https://github.com/borq79/cs.edu/wiki/Game-of-Simon]]
 
 
 
@@ -76,8 +76,6 @@ This project is a simple maker project that involves combining a few motors and 
 **Cost: ~$20**<br/>
 [[Instructions|http://www.instructables.com/id/Simple-Bots-Wobbler/]]
 
-
-* [[E.M.I.L.Y - $12|]]
 <img src="https://cdn.instructables.com/F23/QV7Q/IZ6BPKUX/F23QV7QIZ6BPKUX.MEDIUM.jpg" width=400>
 
 E.M.I.L.Y, or Electronic Matrix I Love You, is a simple project, but involves quite a bit of wiring. It teaches you how to program an Arduino Nano, requires a small bit of soldering, and teaches you how 2D LED Matrices work.
