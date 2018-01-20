@@ -7,7 +7,7 @@ This project allows you to start learning how to program the Arduino microcontro
 
 ## Parts List
 * [[Arduino Kit and Breadboard | https://www.amazon.com/Smraza-Starter-Arduino-Breadboard-Acrylic/dp/B01LX65IK2/ref=sr_1_4?s=electronics&ie=UTF8&qid=1491432224&sr=1-4&keywords=arduino+breadboard+kit]]
-* [[1 1000F Capacitor | https://www.sparkfun.com/products/8982?_ga=1.3780793.801033408.1491430810]
+* [[1 1000F Capacitor | https://www.sparkfun.com/products/8982?_ga=1.3780793.801033408.1491430810]]
 * 1 10K Ohm resistor - Part of Arduino Kit
 * [[1 Piezo Speaker | https://www.adafruit.com/product/160?gclid=CjwKEAjwq5LHBRCN0YLf9-GyywYSJAAhOw6mNTLudzQIozt9MEIaFC9oX3PyGt5Nx4d0WupYk-9wWxoCBp3w_wcB]]
 * [[SainSmart HC-SR04 Ranging Detector Mod Distance Sensor (Blue)	|	https://www.amazon.com/dp/B004U8TOE6?tag=mak041-20]]
@@ -24,15 +24,13 @@ This project allows you to start learning how to program the Arduino microcontro
 1. Download the Library that controls the Distance Sensor [[Here|https://github.com/borq79/cs.edu/raw/master/projects/arduino/simple_alarm_system/src/alarm/lib/NewPing_v1.8.zip]]
 1. Download the Library that controls the Piezo [[Here|https://github.com/borq79/cs.edu/raw/master/projects/arduino/simple_alarm_system/src/alarm/lib/NewTone_v1.0.zip]]
 1. Import the two libraries into the Arduino IDE
-  1. Go to Sketch -> Include Library -> Add .ZIP Library...
-     <img crc="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_zip_library.png">
-  1. Select the zip file you downloaded in step 2
-  1. Repeat this step for the library downloaded in step 3
+    1. Go to Sketch -> Include Library -> Add .ZIP Library... <br/><img src="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_zip_library.png">
+    1. Select the zip file you downloaded in step 2
+    1. Repeat this step for the library downloaded in step 3
 1. Import the Adafruit NeoPixel Library into the Arduino IDE
-  1. Go to Sketch -> Include Library -> Manage Libraries...
-    <img src="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_standard_library.png">
-  1. Search for 'Adafruit Neopixel'
-  1. Select the 'Adafruit Neopixel' cell and then click install
+    1. Go to Sketch -> Include Library -> Manage Libraries... <br/><img src="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_standard_library.png">
+    1. Search for 'Adafruit Neopixel'
+    1. Select the 'Adafruit Neopixel' cell and then click install
     <img src="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_standard_library_second_step.png">
 1. Compile the Source
 1. Send the Program to the Arduino
