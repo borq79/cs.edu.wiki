@@ -194,7 +194,7 @@ The DIY Weather Station is a standard introductory project, but it provides a go
 In this project we’ll take a look at the process of building an LED acrylic sign using NeoPixels.
 
 **Cost: ~$40**<br/>
-[[Instructions|https://github.com/borq79/cs.edu/wiki/Light-Box]]
+[[Instructions|https://github.com/borq79/cs.edu/wiki/Acrylic-LED-Sign]]
 
 ### MintySynth Kit
 <img src="https://cdn-shop.adafruit.com/970x728/2648-00.jpg" width=400>
