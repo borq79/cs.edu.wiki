@@ -1,17 +1,49 @@
 # Cary Library Maker Projects
 
 ## Beginner
-* [[Paper Circuits - $0|https://www.makerspaces.com/paper-circuits/]]
+### Paper Circuits
+![](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2016/09/robot-and-mom-1.jpg?w=400&ssl=1)
 
-* [[Little Bits Inch Worm - This one isn't one you can take home unless you have your own little bits|https://www.makerspaces.com/makerspace-projects-make-an-inchworm-using-littlebits/]]
+This project is great for beginners and for those just getting started. The conductive copper tape allows you to build simple, low voltage/current, circuits that you can build on a piece of paper. You could even create greeting cards using this technique. 
 
-* [[Simple Alarm System -  $20|https://github.com/borq79/cs.edu/tree/master/projects/arduino/simple_alarm_system]]
+**Cost: $0 - $5** *(The library likely has all the parts for this project, so it should be 100% covered)* <br/>
+[[Instructions|https://www.makerspaces.com/paper-circuits/]]
 
-* [[Distance Meter - $20 | https://twitter.com/arduino/status/935616325103349760]]
+### Little Bits Inch Worm
+<img src="https://lh3.googleusercontent.com/2NbOiJqh6DJF9rvtjqag_0fnSFlSTaueJsx8uI6w3FdN37VFOC766tiYJwVTx2FaVQfoRnP1Zbt2ttyOzGF7FIg=s0" width=400>
 
-* [[Game of Simon - $20 | https://github.com/borq79/cs.edu/tree/master/projects/arduino/game_of_simon]]
+This project isn't one that you can take home because the little bits cost is quite expensive. The library, however, has several kits that you can use to experiment with and create this cool little project.
 
-* [[Traffic Light - $12|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
+[[Instructions|https://www.makerspaces.com/makerspace-projects-make-an-inchworm-using-littlebits/]]
+
+### Traffic Light
+
+This project allows you to start learning how to program the Arduino microcontroller. Upon completion of this project you should have some basic understanding of how to update the Arduino's programming and wire up a simple project. The Arduino kit used in this project allows you to easily transition to other projects on this page as several of them utilize the this kit.
+
+**Cost: ~ $12**<br/>
+* [[Instructions|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
+
+### Simple Alarm System
+<img src="https://cdn.makeuseof.com/wp-content/uploads/2013/08/led-rgb-test.jpg" width=400>
+
+This project allows you to start learning how to program the Arduino microcontroller. Upon completion of this project you should have some basic understanding of how to update the Arduino's programming and wire up a simple project. The Arduino kit used in this project allows you to easily transition to other projects on this page as several of them utilize the this kit.
+
+**Cost: ~ $20**<br/>
+[[Instructions|https://github.com/borq79/cs.edu/tree/master/projects/arduino/simple_alarm_system]]
+
+### Distance Meter
+<img src="https://pbs.twimg.com/media/DPv6EOVW4AEfLgH.jpg" width=400>
+This project is very similar to the Simple Alarm System, but it adds a Nokia cell phone display so that you can see how far away items are.
+
+**Cost: ~ $20**<br/>
+[[Instructions | https://twitter.com/arduino/status/935616325103349760]]
+
+### Game of Simon
+
+**Cost: ~ $20**<br/>
+[[Instructions | https://github.com/borq79/cs.edu/tree/master/projects/arduino/game_of_simon]]
+
+
 
 ## Intermediate
 * [[Drawdio kit - $17.50|https://www.adafruit.com/product/124]]
