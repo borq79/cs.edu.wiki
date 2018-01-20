@@ -21,7 +21,7 @@ This project isn't one that you can take home because the little bits cost is qu
 This project allows you to start learning how to program the Arduino microcontroller. Upon completion of this project you should have some basic understanding of how to update the Arduino's programming and wire up a simple project. The Arduino kit used in this project allows you to easily transition to other projects on this page as several of them utilize the this kit.
 
 **Cost: ~ $12**<br/>
-* [[Instructions|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
+[[Instructions|http://www.makeuseof.com/tag/arduino-traffic-light-controller/]]
 
 ### Simple Alarm System
 <img src="https://cdn.makeuseof.com/wp-content/uploads/2013/08/led-rgb-test.jpg" width=400>
@@ -33,12 +33,16 @@ This project allows you to start learning how to program the Arduino microcontro
 
 ### Distance Meter
 <img src="https://pbs.twimg.com/media/DPv6EOVW4AEfLgH.jpg" width=400>
+
 This project is very similar to the Simple Alarm System, but it adds a Nokia cell phone display so that you can see how far away items are.
 
 **Cost: ~ $20**<br/>
 [[Instructions | https://twitter.com/arduino/status/935616325103349760]]
 
 ### Game of Simon
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/game_of_simon/materials/IMG_20160702_155640.jpg" width=400>
+
+This project allows you to build a classic game, the Game of Simon. This project also allows you to start learning how to program the Arduino microcontroller. Upon completion of this project you should have some basic understanding of how to update the Arduino's programming and wire up a simple project. The Arduino kit used in this project allows you to easily transition to other projects on this page as several of them utilize the this kit.
 
 **Cost: ~ $20**<br/>
 [[Instructions | https://github.com/borq79/cs.edu/tree/master/projects/arduino/game_of_simon]]
