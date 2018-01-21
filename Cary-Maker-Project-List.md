@@ -83,53 +83,53 @@ E.M.I.L.Y, or Electronic Matrix I Love You, is a simple project, but involves qu
 **Cost: ~$20**<br/>
 [[Instructions|https://github.com/borq79/cs.edu/wiki/Emily]]
 
-* [[Color Detector - $12|https://blog.arduino.cc/2017/08/30/rgb-led-color-detector/]]
-<img src="" width=400>
+### Color Detector
+<img src="https://blog.arduino.cc/wp-content/uploads/2017/08/FRHU5HYJ6QQJ5U9.MEDIUM.jpg" width=400>
 
-This project
+Attempt to detect the color of a piece of paper using a photoresistor. 
 
-**Cost: $**<br/>
-[[Instructions|]]
+**Cost: $12**<br/>
+[[Instructions|https://blog.arduino.cc/2017/08/30/rgb-led-color-detector/]]
 
-* [[Heart Monitor - $15|http://www.instructables.com/id/Arduino-Heart-Rate-Monitor/]]
-<img src="" width=400>
+### Heart Monitor
+<img src="https://cdn.instructables.com/FKY/AFH4/IZ6CK8VU/FKYAFH4IZ6CK8VU.MEDIUM.jpg" width=400>
 
-This project
+This simple and inexpensive project is based around the MAX30100 sensor breakout board and utilizes a small 0.91" OLED display to report the heart rate and oxygenation level.
 
-**Cost: $**<br/>
-[[Instructions|]]
+**Cost: $15**<br/>
+[[Instructions|http://www.instructables.com/id/Arduino-Heart-Rate-Monitor/]]
 
-* [[Fidget Spinner Revolution Counter - $20|https://create.arduino.cc/projecthub/andriy-baranov/fidget-spinner-rpm-counter-253ac0?ref=platform&ref_id=424_recent___&offset=4]]
-<img src="" width=400>
+### Fidget Spinner Revolution Counter
+<img src="https://hackster.imgix.net/uploads/attachments/322844/p70705-203227_01_I6BMQI41HP.jpg" width=400>
 
-This project
+This project will let you count the number of times the fidget spinner rotates per minute.
 
-**Cost: $**<br/>
-[[Instructions|]]
+**Cost: $20**<br/>
+[[Instructions|https://create.arduino.cc/projecthub/andriy-baranov/fidget-spinner-rpm-counter-253ac0?ref=platform&ref_id=424_recent___&offset=4]]
 
-* [[Plant Emoji Moisture Sensor -  $38|https://github.com/borq79/cs.edu/tree/master/projects/arduino/plant_emoji]]
-<img src="" width=400>
+### Plant Emoji Moisture Sensor
+<img src="https://cdn.instructables.com/F9Y/JSB6/IXLAFJX2/F9YJSB6IXLAFJX2.MEDIUM.jpg" width=400>
 
-This project
+This project will detect the amount of moisture in the soil and show a smiley face when there is enough water, and a frowny face when the plant needs to be watered.
 
-**Cost: $**<br/>
-[[Instructions|]]
+**Cost: $38**<br/>
+[[Instructions|https://github.com/borq79/cs.edu/tree/master/projects/arduino/plant_emoji]]
 
-* [[Calculator Kit - $43.95|https://www.adafruit.com/product/1308]]
-<img src="" width=400>
+### Calculator Kit
+<img src="https://cdn-shop.adafruit.com/970x728/1308-00.jpg" width=400>
 
-This project
+The SpikenzieLabs Calculator Kit another one of a kind, 100% original SpikenzieLabs' kit. Easy to solder with through hole parts that it is both useful and super cool! Comes as a kit of electronic and plastic parts, after it is assembled you will have a lovely battery-powered pocket calculator. If you're feeling extra-adventurous, the chip is programmed with an Arduino-compatible bootloader so it's very hackable as well. Some tools are required to assemble: soldering iron, solder, and wire cutters. You'll also want some masking tape and a hex wrench (although we just used pliers assemble the screws)
 
-**Cost: $**<br/>
-[[Instructions|]]
+**Cost: $43.95**<br/>
+[[Instructions|https://www.adafruit.com/product/1308]]
 
-* [[Light Synth - $29.95|https://www.adafruit.com/product/2602]]
-<img src="" width=400>
+### Light Synth
+<img src="https://cdn-shop.adafruit.com/970x728/2602-04.jpg" width=400>
 
-This project
+Play the light fantastic with this DIY kit for NeoPixels. The Rainbow Light Show Kit from Spikenzielabs is a great electronics kit with easy to solder through hole parts and an instruction guide that is packed with photo rich instructions.
 
-**Cost: $**<br/>
-[[Instructions|]]
+**Cost: $29.95**<br/>
+[[Instructions|https://www.adafruit.com/product/2602]]
 
 ### MintyBoost Kit
 <img src="https://cdn-shop.adafruit.com/970x728/14-00.jpg" width=400>
