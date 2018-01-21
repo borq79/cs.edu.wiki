@@ -20,6 +20,7 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 * [[Mini Bread Board|https://www.amazon.com/Qunqi-Points-Breadboard-Arduino-ProtoShield/dp/B0132KFWAM/ref=sr_1_2?s=industrial&ie=UTF8&qid=1506218882&sr=1-2&keywords=mini+breadboard]]
 * [[DC Jack|https://www.amazon.com/gp/product/B01ERPCV1Y/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1]]
 * [[Diodes|https://www.adafruit.com/product/755]]
+* [[Switches|https://www.amazon.com/gp/product/B01MXIVDCT/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 
 ## Schematic
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/acrylicsign.png">
