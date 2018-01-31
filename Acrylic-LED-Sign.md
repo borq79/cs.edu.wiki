@@ -7,7 +7,7 @@
 
 
 * [[YouTube Video of CNC Carving a Purdue P|https://youtu.be/_H4qnLh6H-I]]
-* [[YouTube Video of CNC Carving a Pokemon Character|https://youtu.be/_H4qnLh6H-I]]
+* [[YouTube Video of CNC Carving a Pokemon Character|https://youtu.be/0XFh-swISEQ]]
 
 
 
