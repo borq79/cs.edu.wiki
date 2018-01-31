@@ -5,11 +5,11 @@
 
 <img src="https://s3.amazonaws.com/learn-production/guides/images/000/001/755/medium800/hero-guide-thumb.jpg?1503845726" width=400>
 
-<br/>
+<br>
 * [[YouTube Video of CNC Carving a Purdue P|https://youtu.be/_H4qnLh6H-I]]
 * [[YouTube Video of CNC Carving a Pokemon Character|https://youtu.be/_H4qnLh6H-I]]
 
-<br/>
+<br>
 This project allows you to build a small box that projects LEDs into an acrylic sheet. The sheet is etched by a CNC machine.
 
 ## Parts List
