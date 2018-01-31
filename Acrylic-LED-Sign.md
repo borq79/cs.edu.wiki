@@ -2,7 +2,6 @@
 
 [[Inspired by this project|https://learn.adafruit.com/led-acrylic-sign]]
 
-# Light box
 
 <img src="https://s3.amazonaws.com/learn-production/guides/images/000/001/755/medium800/hero-guide-thumb.jpg?1503845726" width=400>
 
