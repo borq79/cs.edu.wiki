@@ -189,7 +189,8 @@ The DIY Weather Station is a standard introductory project, but it provides a go
 [[Instructions|https://github.com/borq79/diy_weather_station/wiki]]
 
 ### Acrylic LED Sign
-<img src="https://s3.amazonaws.com/learn-production/guides/images/000/001/755/medium800/hero-guide-thumb.jpg?1503845726" width=400>
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/greenpurdue.jpg?1503845726" width=400>
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/purplepurdue.jpg?1503845726" width=400>
 
 In this project we’ll take a look at the process of building an LED acrylic sign using NeoPixels.
 
