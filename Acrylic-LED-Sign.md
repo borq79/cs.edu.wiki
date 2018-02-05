@@ -3,12 +3,12 @@
 [[Inspired by this project|https://learn.adafruit.com/led-acrylic-sign]]
 
 
-<img src="https://s3.amazonaws.com/learn-production/guides/images/000/001/755/medium800/hero-guide-thumb.jpg?1503845726" width=400>
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/purplepurdue.jpg?1503845726" width=400>
 
 
 * [[YouTube Video of CNC Carving a Purdue P|https://youtu.be/_H4qnLh6H-I]]
 * [[YouTube Video of CNC Carving a Pokemon Character|https://youtu.be/0XFh-swISEQ]]
-
+* [[YouTube Video of Purdue P Lit|https://youtu.be/xa-YV78-Db0]]
 
 
 This project allows you to build a small box that projects LEDs into an acrylic sheet. The sheet is etched by a CNC machine.
