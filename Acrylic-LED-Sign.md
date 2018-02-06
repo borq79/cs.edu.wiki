@@ -37,15 +37,25 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 ## Instructions
 ### Box Assembly
 
-# Cut a 1/4" x 1-15/16" rectangle out of the box top. It should be directly in the center of the lid
-# On one side of the box (which will end up being the back) drill a 1/4" hole 1-3/4" over from the side of the box, and 3/16" up from the bottom of the box. This will serve as the hole for the DC jack/plug.
-# On the same side of the box (the back) cut a 1/4" x 1/8" rectangle (for the switch) that is flush with the bottom of the box and 1/2" from the side of the box (about half way between the DC jack and side of the box).
-# Place the two bread boards inside the box, opposite the switch and DC jack cutouts. Make sure the tabs on the boards face inwards so that the boards are flush against the side of the box.
-# Solder two wires to the switch as in the diagram and glue the switch to the bottom of the box so that it aligns with the cutout and can be used from the outside when the lid is closed
-# Solder three wires to the DC Jack as in the diagram and glue the jack to the bottom of the box so that it aligns with the cutout and can be used from the outside when the lid is closed
-# Solder a 4-pin header to the 8 LED strip on the input side (cut off 4 pins from the 40x1 header)
-# Under the LED strip, solder the two ground pins together using a very small wire
-# Place three female-male wires on the 8 LED strip (GND, VCC, and DIN) as in the diagram
-# Put some putty (poster putty) on the bottom center of the box and adhere the LED strip to the putty
-# Wire up the rest of the parts as indicated in the wire diagram. Be sure to orient the parts accordingly. Note the orientation of the capacitor and the diodes.
-# Test out the wiring with a 9V battery, then with a 9V power supply, and then with the 9V battery and power supply. It should work in all three cases and the switch should always turn on and off the power regardless of the source. This allows you to move around with the 9V (no wires) or plug it in for longer periods of time.
+1. Cut a 1/4" x 1-15/16" rectangle out of the box top. It should be directly in the center of the lid
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/top.jpg" width=400>
+
+2. On one side of the box (which will end up being the back) drill a 1/4" hole 1-3/4" over from the side of the box, and 3/16" up from the bottom of the box. This will serve as the hole for the DC jack/plug.
+3. On the same side of the box (the back) cut a 1/4" x 1/8" rectangle (for the switch) that is flush with the bottom of the box and 1/2" from the side of the box (about half way between the DC jack and side of the box).
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/side.jpg" width=400>
+
+4. Place the two bread boards inside the box, opposite the switch and DC jack cutouts. Make sure the tabs on the boards face inwards so that the boards are flush against the side of the box.
+5. Solder two wires to the switch as in the diagram and glue the switch to the bottom of the box so that it aligns with the cutout and can be used from the outside when the lid is closed
+6. Solder three wires to the DC Jack as in the diagram and glue the jack to the bottom of the box so that it aligns with the cutout and can be used from the outside when the lid is closed
+7. Solder a 4-pin header to the 8 LED strip on the input side (cut off 4 pins from the 40x1 header)
+8. Under the LED strip, solder the two ground pins together using a very small wire
+9. Place three female-male wires on the 8 LED strip (GND, VCC, and DIN) as in the diagram
+10. Put some putty (poster putty) on the bottom center of the box and adhere the LED strip to the putty
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/ledstrip.jpg" width=400>
+
+11. Wire up the rest of the parts as indicated in the wire diagram. Be sure to orient the parts accordingly. Note the orientation of the capacitor and the diodes.
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/topview.jpg" width=400>
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/topview2.jpg" width=400>
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/partscloseup.jpg" width=400>
+
+12. Test out the wiring with a 9V battery, then with a 9V power supply, and then with the 9V battery and power supply. It should work in all three cases and the switch should always turn on and off the power regardless of the source. This allows you to move around with the 9V (no wires) or plug it in for longer periods of time.
