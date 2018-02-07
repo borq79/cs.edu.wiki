@@ -46,8 +46,8 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/side.jpg" width=400>
 
 4. Place the two bread boards inside the box, opposite the switch and DC jack cutouts. Make sure the tabs on the boards face inwards so that the boards are flush against the side of the box.
-5. Solder two wires to the switch as in the diagram and glue the switch to the bottom of the box so that it aligns with the cutout and can be used from the outside when the lid is closed
-6. Solder three wires to the DC Jack as in the diagram and glue the jack to the bottom of the box so that it aligns with the cutout and can be used from the outside when the lid is closed
+5. Solder two wires to the switch as in the diagram and glue the switch to the bottom of the box so that it aligns with the cutout and can be used from the outside when the lid is closed. Pin any two adjacent pins (e.g. the left and middle or right and middle) as they will be connected when the switch is closed. If you wire up the switch to only use the outer two pins, the switch will never close. Note, you will have one unused pin on the switch, which is expected.
+6. Solder three wires to the DC Jack as in the diagram and glue the jack to the bottom of the box so that it aligns with the cutout and can be used from the outside when the lid is closed. In the diagram, the red wire connects to the pin farthest from the insert (hole in front where the plug goes). The middle pin is where the yellow wire goes. The green goes closest to the insert.
 7. Solder a 4-pin header to the 8 LED strip on the input side (cut off 4 pins from the 40x1 header)
 8. Under the LED strip, solder the two ground pins together using a very small wire
 9. Place three female-male wires on the 8 LED strip (GND, VCC, and DIN) as in the diagram
