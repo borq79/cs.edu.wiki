@@ -16,6 +16,7 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 ## Parts List
 * [[9V Power Supply|http://www.dx.com/p/arduino-9v-1a-power-adapter-black-2-flat-pin-plug-100cm-cable-126288#.WOV19zvytaR]]
 * [[9V Battery Clip|https://www.amazon.com/AspenTek-Battery-Accessories-5-5mm-Arduino/dp/B00NIP0P9U/ref=sr_1_9?s=electronics&ie=UTF8&qid=1506381036&sr=1-9&keywords=9V+battery+clip]]
+* 9V Battery
 * [[Arduino Nano|https://www.amazon.com/gp/product/B00SGMEH7G/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 * [[1 1000F Capacitor | https://www.sparkfun.com/products/8982?_ga=1.3780793.801033408.1491430810]]
 * [[1 10K Ohm resistor|https://www.amazon.com/gp/product/B00IWXEUIU/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
