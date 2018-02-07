@@ -18,7 +18,7 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 * [[9V Battery Clip|https://www.amazon.com/AspenTek-Battery-Accessories-5-5mm-Arduino/dp/B00NIP0P9U/ref=sr_1_9?s=electronics&ie=UTF8&qid=1506381036&sr=1-9&keywords=9V+battery+clip]]
 * [[Arduino Nano|https://www.amazon.com/gp/product/B00SGMEH7G/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 * [[1 1000F Capacitor | https://www.sparkfun.com/products/8982?_ga=1.3780793.801033408.1491430810]]
-* 1 10K Ohm resistor - Part of Arduino Kit
+* [[1 10K Ohm resistor|https://www.amazon.com/gp/product/B00IWXEUIU/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 * [[Bumper Feet|https://www.adafruit.com/product/550]]
 * [[Neopixel Strip|https://www.adafruit.com/product/1426]]
 * [[Project Box|https://www.amazon.com/Hammond-1591GSBK-ABS-Project-Black/dp/B0002BENLY/ref=sr_1_9?ie=UTF8&qid=1506219090&sr=8-9&keywords=Project+Box+Black]]
