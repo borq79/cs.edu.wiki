@@ -40,7 +40,7 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 1. Cut a 1/4" x 1-15/16" rectangle out of the box top. It should be directly in the center of the lid
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/top.jpg" width=400>
 
-2. On one side of the box (which will end up being the back) drill a 1/4" hole 1-3/4" over from the side of the box, and 3/16" up from the bottom of the box. This will serve as the hole for the DC jack/plug.
+2. On one side of the box (which will end up being the back) drill a 1/4" hole whose center is 1-3/4" over from the side of the box, and 3/16" up from the bottom of the box. This will serve as the hole for the DC jack/plug.
 3. On the same side of the box (the back) cut a 1/4" x 1/8" rectangle (for the switch) that is flush with the bottom of the box and 1/2" from the side of the box (about half way between the DC jack and side of the box).
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/side.jpg" width=400>
 
