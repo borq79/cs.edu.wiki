@@ -76,6 +76,7 @@ This project is a simple maker project that involves combining a few motors and 
 **Cost: ~$20**<br/>
 [[Instructions|http://www.instructables.com/id/Simple-Bots-Wobbler/]]
 
+### E.M.I.L.Y
 <img src="https://cdn.instructables.com/F23/QV7Q/IZ6BPKUX/F23QV7QIZ6BPKUX.MEDIUM.jpg" width=400>
 
 E.M.I.L.Y, or Electronic Matrix I Love You, is a simple project, but involves quite a bit of wiring. It teaches you how to program an Arduino Nano, requires a small bit of soldering, and teaches you how 2D LED Matrices work.
