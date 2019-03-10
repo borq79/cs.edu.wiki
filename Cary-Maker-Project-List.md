@@ -59,16 +59,6 @@ Drawdio is an electronic pencil that lets you make music while you draw! It's gr
 **Cost: $17.50**<br/>
 [[Kit with Instructions|https://www.adafruit.com/product/124]]
 
-### Pimoroni Pirate Radio
-<img src="https://cdn-shop.adafruit.com/1200x900/3477-01.jpg" width=400>
-
-Pirate Radio uses the new pHAT BEAT DAC and stereo amp to drive the single speaker (left and right channels are mixed when you flip the DIP switch on the underside to mono mode). pHAT BEAT uses the same I2S mono DAC and amplifier that Pimoroni uses on Speaker pHAT and Picade HAT and... adds a second one for stereo goodness! The two rows of 8 APA102 RGB LEDs make the perfect VU meter, and there are 6 buttons along the edges to control your audio.
-
-This kit takes advantage of the built-in wireless LAN and Bluetooth on the Pi Zero W, meaning that there's no need for a USB Wi-Fi dongle.
-
-**Cost: $49.95**<br/>
-[[Kit with Instructions|https://www.adafruit.com/product/3477]]
-
 ### Timesquare Watch
 <img src="https://cdn-shop.adafruit.com/product-videos/1024x768/1106-06.jpg" width=400>
 
@@ -109,22 +99,6 @@ This simple and inexpensive project is based around the MAX30100 sensor breakout
 
 **Cost: $15**<br/>
 [[Instructions|http://www.instructables.com/id/Arduino-Heart-Rate-Monitor/]]
-
-### Fidget Spinner Revolution Counter
-<img src="https://hackster.imgix.net/uploads/attachments/322844/p70705-203227_01_I6BMQI41HP.jpg" width=400>
-
-This project will let you count the number of times the fidget spinner rotates per minute.
-
-**Cost: $20**<br/>
-[[Instructions|https://create.arduino.cc/projecthub/andriy-baranov/fidget-spinner-rpm-counter-253ac0?ref=platform&ref_id=424_recent___&offset=4]]
-
-### Plant Emoji Moisture Sensor
-<img src="https://cdn.instructables.com/F9Y/JSB6/IXLAFJX2/F9YJSB6IXLAFJX2.MEDIUM.jpg" width=400>
-
-This project will detect the amount of moisture in the soil and show a smiley face when there is enough water, and a frowny face when the plant needs to be watered.
-
-**Cost: $38**<br/>
-[[Instructions|https://github.com/borq79/cs.edu/tree/master/projects/arduino/plant_emoji]]
 
 ### Calculator Kit
 <img src="https://cdn-shop.adafruit.com/970x728/1308-00.jpg" width=400>
@@ -190,6 +164,15 @@ Calculator watches are back, but microcontroller watches are always in style. Ma
 
 **Cost: $59.95**<br/>
 [[Kit and Instructions|https://www.adafruit.com/product/950?gclid=COeXwI2zjNYCFdG1wAodKrIL0Q]]
+
+### Plant Emoji Moisture Sensor
+<img src="https://cdn.instructables.com/F9Y/JSB6/IXLAFJX2/F9YJSB6IXLAFJX2.MEDIUM.jpg" width=400>
+
+This project will detect the amount of moisture in the soil and show a smiley face when there is enough water, and a frowny face when the plant needs to be watered.
+
+**Cost: $38**<br/>
+[[Instructions|https://github.com/borq79/cs.edu/tree/master/projects/arduino/plant_emoji]]
+
 
 ### Weather Station
 <img src="https://github.com/borq79/diy_weather_station/raw/master/wiki/images/weatherstationclose.jpg" width=400>
