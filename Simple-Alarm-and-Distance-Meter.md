@@ -12,6 +12,7 @@ This project allows you to start learning how to program the Arduino microcontro
 * [[1 Piezo Speaker | https://www.adafruit.com/product/160?gclid=CjwKEAjwq5LHBRCN0YLf9-GyywYSJAAhOw6mNTLudzQIozt9MEIaFC9oX3PyGt5Nx4d0WupYk-9wWxoCBp3w_wcB]]
 * [[SainSmart HC-SR04 Ranging Detector Mod Distance Sensor (Blue)	|	https://www.amazon.com/dp/B004U8TOE6?tag=mak041-20]]
 * [[10 LEDs from a WS2812B Individually Addressable LED Strip Light	$27.99 | https://www.amazon.com/gp/product/B00ZHB9M6A/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
+* [[ (Optional) Nokia Display | https://www.amazon.com/gp/product/B00O2LLT30/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1]]
 
 ## Schematic
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/simple_alarm_system/alarm_schematic.png">
