@@ -21,7 +21,8 @@ This project allows you to start learning how to program the Arduino microcontro
 [[Arduino Source|https://github.com/borq79/cs.edu/blob/master/projects/arduino/simple_alarm_system/src/alarm/alarm.ino]]
 
 ## Steps to Program
-1. Download the [[source code here|https://github.com/borq79/cs.edu/blob/master/projects/arduino/simple_alarm_system/src/alarm/alarm.ino]]
+1. Download the [[source code zip file here|https://github.com/borq79/cs.edu/archive/master.zip]]. *Note* As the zip file is quite large, you could also skip the download of the zip file (and the next step) and download the files individually. To do so create a directory (on the Desktop is fine) called 'alarm' and download all .cpp, .h, .c, and .ino files and then open the project by double clicking on the alarm.ino file. 
+1. Extract the zip file (on the Desktop is fine) and go to the folder projects/arduino/simple_alarm_system/src/alarm/ and double click on the alarm.ino file to open the project. 
 1. Download the Library that controls the Distance Sensor [[Here|https://github.com/borq79/cs.edu/raw/master/projects/arduino/simple_alarm_system/src/alarm/lib/NewPing_v1.8.zip]]
 1. Download the Library that controls the Piezo [[Here|https://github.com/borq79/cs.edu/raw/master/projects/arduino/simple_alarm_system/src/alarm/lib/NewTone_v1.0.zip]]
 1. Import the two libraries into the Arduino IDE
