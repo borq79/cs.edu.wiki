@@ -201,3 +201,6 @@ The MintySynth kit - 2.0 is a great way to make your next musical creation while
 
 **Cost: $34.95**<br/>
 [[Kit and Instructions|https://www.adafruit.com/product/2648?gclid=COj1_aWLitYCFYm4wAod4YkCMQ]]
+
+### HackerSpace Magazine Projects
+[[HackSpace Magazine Projects|https://hackspace.raspberrypi.org/issues]]
