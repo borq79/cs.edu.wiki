@@ -3,11 +3,14 @@
 ## Beginner
 ### Paper Circuits
 ![](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2016/09/robot-and-mom-1.jpg?w=400&ssl=1)
+<img src="https://www.makerspaces.com/wp-content/uploads/2019/09/School-Bus-Flashing-Animation.gif" width=400>
 
 This project is great for beginners and for those just getting started. The conductive copper tape allows you to build simple, low voltage/current, circuits that you can build on a piece of paper. You could even create greeting cards using this technique.
 
 **Cost: $0 - $5** *(The library likely has all the parts for this project, so it should be 100% covered)* <br/>
 [[Instructions|https://www.makerspaces.com/paper-circuits/]]
+
+[[More Options/Templates|https://www.makerspaces.com/paper-circuits-project-school-bus/]]
 
 ### Little Bits Inch Worm
 <img src="https://lh3.googleusercontent.com/2NbOiJqh6DJF9rvtjqag_0fnSFlSTaueJsx8uI6w3FdN37VFOC766tiYJwVTx2FaVQfoRnP1Zbt2ttyOzGF7FIg=s0" width=400>
