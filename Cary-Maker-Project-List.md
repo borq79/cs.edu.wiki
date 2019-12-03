@@ -76,7 +76,7 @@ Show up stylish AND on time to any event with this awesome looking DIY watch. We
 
 This project is a simple maker project that involves combining a few motors and some ordinary household products to create a walking robot.
 
-**Cost: ~$20**<br/>
+**Cost: ~$40**<br/>
 [[Instructions|http://www.instructables.com/id/Simple-Bots-Wobbler/]]
 
 ### E.M.I.L.Y
