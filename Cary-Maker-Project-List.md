@@ -135,7 +135,7 @@ This project allows you to create a simple controller that allows you to select 
 **Cost: ~$45**<br/>
 [[Instructions|https://github.com/borq79/cs.edu/wiki/Light-Box]]
 
-## Intermediate++
+## Advanced
 ### Mini Strandbeest
 <img src="https://cdn-shop.adafruit.com/1200x900/1835-01.jpg" width=400>
 
