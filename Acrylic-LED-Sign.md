@@ -42,6 +42,13 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 1. Compile the Source
 1. Send the Program to the Arduino. Instructions [here](https://www.arduino.cc/en/Guide/Environment#toc9) on how to do this.
 
+### Acrylic Design
+1. Create an account on [Easel online](http://easel.inventables.com/users/sign_in)
+1. Setup your project for a 8"x12"x1/4" sheet of Acrylic
+1. You can import an SVG or PNG of something you want to trace.
+1. Ensure the image only uses the top half of the acrylic, as we split the sheet into two halves.
+1. Leave at least 1-1.5" of space on the bottom of the drawing for the slotted cut out that will be done after.
+
 ### Box Assembly
 1. Cut a 1/4" x 1-15/16" rectangle out of the box top. It should be directly in the center of the lid
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/top.jpg" width=400>
