@@ -14,6 +14,22 @@ This project allows you to start learning how to program the Arduino microcontro
 * [[10 LEDs from a WS2812B Individually Addressable LED Strip Light	$27.99 | https://www.amazon.com/gp/product/B00ZHB9M6A/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 * [[ (Optional) Nokia Display | https://www.amazon.com/gp/product/B00O2LLT30/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1]]
 
+## Steps
+1. Program the Arduino by following the steps [below](#steps-to-program)
+1. Solder the three wires to the LED strip
+1. Wire up the entire project according to the [schematic below](#schematic)
+
+### Tips for a successful project
+* Some of the parts may not match 100% to the pins on the schematic. Review the pin names (e.g. Vin, GND) to be sure you have it wired up correctly before supplying power to the Arduinio
+* Make sure the capacitor is oriented correctly. It has polarity and has to be in the right way in order to work (the gray paint should help you position the part correctly).
+* The distance sensor requires you to have approximately 71cm (28" inches) of distance between the sensor and the edge of the door. To test this out in the lab, put up a stationary object (e.g. back of the laptop) and place the sensor about 71cm away from the object. Hold the sensor still. Then run your hand between the sensor and the stationary object to simulate someone walking through the door.
+
+
+### Customizing your alarm
+* If you wish to change how long the alarm sounds, change [this line](https://github.com/borq79/cs.edu/blob/master/projects/arduino/simple_alarm_system/src/alarm/alarm.ino#L20). The time is in milliseconds (1 second * 1000).
+* Currently you CANNOT change the color of the text on the display as it is a monochromatic display and only shows text in yellow. You can change the text size, however, by editing [these lines](https://github.com/borq79/cs.edu/blob/master/projects/arduino/simple_alarm_system/src/alarm/alarm.ino#L45-L53)
+* Change the distance (width) of the sensor for your size door [here](https://github.com/borq79/cs.edu/blob/master/projects/arduino/simple_alarm_system/src/alarm/alarm.ino#L25)
+* [This method](https://github.com/borq79/cs.edu/blob/master/projects/arduino/simple_alarm_system/src/alarm/alarm.ino#L59) can be changed to only update the display and not sound an alarm but you may require assistance. The first two `if` statements should be commented out. Another option is to simply remove the speaker and/or lights from the board.
 ## Schematic
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/simple_alarm_system/alarm_schematic.png">
 
@@ -35,4 +51,4 @@ This project allows you to start learning how to program the Arduino microcontro
     1. Select the 'Adafruit Neopixel' cell and then click install
     <img src="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_standard_library_second_step.png">
 1. Compile the Source
-1. Send the Program to the Arduino
+1. Send the Program to the Arduino. Instructions [here](https://www.arduino.cc/en/Guide/Environment#toc9) on how to do this.
