@@ -11,7 +11,7 @@
 * [[YouTube Video of Purdue P Lit|https://youtu.be/xa-YV78-Db0]]
 
 
-This project allows you to build a small box that projects LEDs into an acrylic sheet. The sheet is etched by a CNC machine.
+This project allows you to build a small box that projects LEDs into an acrylic sheet. The sheet is etched by a CNC machine. You will need to create an account with the [Easel online](http://easel.inventables.com/users/sign_in) drawing platform. This is where you will make your design for the acrylic sheet.
 
 ## Parts List
 * [[9V Power Supply|http://www.dx.com/p/arduino-9v-1a-power-adapter-black-2-flat-pin-plug-100cm-cable-126288#.WOV19zvytaR]]
@@ -29,18 +29,22 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 * [[Switches|https://www.amazon.com/gp/product/B01MXIVDCT/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 * [[Poster Putty|https://www.amazon.com/Duck-Removable-Mounting-Poster-1436912/dp/B000BQMFEC/ref=sr_1_1?ie=UTF8&qid=1517923688&sr=8-1&keywords=poster+putty]]
 * [[40x1 Pin Header|https://www.amazon.com/gp/product/B00FR19WQA/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
-## Schematic
-<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/acrylicsign.png">
-
-## Code
-[[Arduino Source|https://github.com/borq79/cs.edu/blob/master/projects/arduino/acrylic_sign/acrylic_sign.ino]]
 
 ## Instructions
-### Box Assembly
+### Programming the Arudino Nano
+1. Download the [[code here|https://github.com/borq79/cs.edu/blob/master/projects/arduino/acrylic_sign/acrylic_sign.ino]]
+1. Open the Arduino IDE
+1. Import the Adafruit NeoPixel Library into the Arduino IDE
+    1. Go to Sketch -> Include Library -> Manage Libraries... <br/><img src="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_standard_library.png">
+    1. Search for 'Adafruit Neopixel'
+    1. Select the 'Adafruit Neopixel' cell and then click install
+    <img src="https://github.com/borq79/cs.edu/raw/master/wiki/images/misc/add_standard_library_second_step.png">
+1. Compile the Source
+1. Send the Program to the Arduino. Instructions [here](https://www.arduino.cc/en/Guide/Environment#toc9) on how to do this.
 
+### Box Assembly
 1. Cut a 1/4" x 1-15/16" rectangle out of the box top. It should be directly in the center of the lid
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/top.jpg" width=400>
-
 2. On one side of the box (which will end up being the back) drill a 1/4" hole whose center is 1-3/4" over from the side of the box, and 3/16" up from the bottom of the box. This will serve as the hole for the DC jack/plug.
 3. On the same side of the box (the back) cut a 1/4" x 1/8" rectangle (for the switch) that is flush with the bottom of the box and 1/2" from the side of the box (about half way between the DC jack and side of the box).
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/side.jpg" width=400>
@@ -60,3 +64,16 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 <img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/partscloseup.jpg" width=400>
 
 12. Test out the wiring with a 9V battery, then with a 9V power supply, and then with the 9V battery and power supply. It should work in all three cases and the switch should always turn on and off the power regardless of the source. This allows you to move around with the 9V (no wires) or plug it in for longer periods of time.
+
+### Troubleshooting Tips
+* Ensure the diodes are facing the correct direction
+* Ensure the capacitor is in the correct orientation (gray paint helps you identify the correct position)
+* Ensure the three wires from the DC jack are correct. 
+* Seek out help if the unit powers on with just the 9V battery or just the wall power, but not both
+
+## Schematic
+<img src="https://github.com/borq79/cs.edu/raw/master/projects/arduino/acrylic_sign/materials/acrylicsign.png">
+
+## Code
+[[Arduino Source|https://github.com/borq79/cs.edu/blob/master/projects/arduino/acrylic_sign/acrylic_sign.ino]]
+
