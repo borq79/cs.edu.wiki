@@ -174,7 +174,7 @@ Calculator watches are back, but microcontroller watches are always in style. Ma
 This project will detect the amount of moisture in the soil and show a smiley face when there is enough water, and a frowny face when the plant needs to be watered.
 
 **Cost: $38**<br/>
-[[Instructions|https://github.com/borq79/cs.edu/tree/master/projects/arduino/plant_emoji]]
+[[Instructions|https://github.com/borq79/cs.edu/wiki/Plant-Emoji]]
 
 
 ### Weather Station
