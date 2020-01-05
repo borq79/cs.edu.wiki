@@ -36,7 +36,7 @@ There are two sets of instructions for this project. It is a good idea to first 
 
 7. Place the Piezo so that one leg goes into the GND (blue) row of the breadboard and the other leg is connected via a female-male wire that goes to pin 6 of the Arduino.
 
-You should now be able to power up the board either using the USB cable plugged into the PC or using a 9V battery and adapter. 
+You should now be able to power up the board either using the USB cable plugged into the PC or using a 9V battery and adapter.
 **NOTE** Don't plug the USB and the 9V battery in at the same time.
 
 To test your setup, grab a moist paper towel and place it across the two legs of the soil sensor. When the towel is on the sensor the face on the display should be happy. When it is removed it should be sad. It will be sad when the board first powers on.
@@ -89,7 +89,7 @@ These steps are used to create a setup that will sit in the potted plant. It can
 17. Secure a 9V battery to the back of the Arduino with hot glue
 
 ## Schematic
-<img src="https://raw.githubusercontent.com/borq79/cs.edu/master/projects/arduino/plant_emoji/images/plant_schematic.png">
+<img src="https://raw.githubusercontent.com/borq79/cs.edu/master/projects/arduino/plant_emoji/images/plant_schematic.png" width=1600>
 
 ## Code
 [[Arduino Source|https://github.com/borq79/cs.edu/blob/master/projects/arduino/plant_emoji/src/plant_emoji/plant_emoji.ino]]
