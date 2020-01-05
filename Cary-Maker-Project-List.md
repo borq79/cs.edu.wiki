@@ -103,13 +103,17 @@ This simple and inexpensive project is based around the MAX30100 sensor breakout
 **Cost: $15**<br/>
 [[Instructions|http://www.instructables.com/id/Arduino-Heart-Rate-Monitor/]]
 
-### Calculator Kit
-<img src="https://cdn-shop.adafruit.com/970x728/1308-00.jpg" width=400>
+### Adafruit Pocket Computer
+<img src="https://cdn-shop.adafruit.com/970x728/4176-01.jpg" width=400>
 
-The SpikenzieLabs Calculator Kit another one of a kind, 100% original SpikenzieLabs' kit. Easy to solder with through hole parts that it is both useful and super cool! Comes as a kit of electronic and plastic parts, after it is assembled you will have a lovely battery-powered pocket calculator. If you're feeling extra-adventurous, the chip is programmed with an Arduino-compatible bootloader so it's very hackable as well. Some tools are required to assemble: soldering iron, solder, and wire cutters. You'll also want some masking tape and a hex wrench (although we just used pliers assemble the screws)
+Get yourself a kit that can do it all! The M5Stack FACES Pocket Computer is a ESP32-based 3-in-1 pack with swappable keyboard / Gaming / calculator panels! Each panel can be upgraded through downloading firmware updates.
 
-**Cost: $43.95**<br/>
-[[Instructions|https://www.adafruit.com/product/1308]]
+This open source kit is based on the ESP32 WiFi microcontroller and is compatible with MicroPython and Arduino. It comes jam-packed with Wi-Fi / Bluetooth capability, running at 240 MHz with the dual-core processor and 4MB of SPI Flash.
+
+For people who want to make advanced ESP32 projects with a display, user interface, speaker, and all the buttons you could ever want. It's super easy to snap in whatever configuration you like, no soldering required
+
+**Cost: $69.95**<br/>
+[[Instructions|https://www.adafruit.com/product/4176]]
 
 ### Light Synth
 <img src="https://cdn-shop.adafruit.com/970x728/2602-04.jpg" width=400>
@@ -174,7 +178,7 @@ Calculator watches are back, but microcontroller watches are always in style. Ma
 This project will detect the amount of moisture in the soil and show a smiley face when there is enough water, and a frowny face when the plant needs to be watered.
 
 **Cost: $38**<br/>
-[[Instructions|https://github.com/borq79/cs.edu/tree/master/projects/arduino/plant_emoji]]
+[[Instructions|https://github.com/borq79/cs.edu/wiki/Plant-Emoji]]
 
 
 ### Weather Station
