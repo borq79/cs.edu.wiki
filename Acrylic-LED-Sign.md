@@ -75,7 +75,9 @@ This project allows you to build a small box that projects LEDs into an acrylic 
 ### Troubleshooting Tips
 * Ensure the diodes are facing the correct direction
 * Ensure the capacitor is in the correct orientation (gray paint helps you identify the correct position)
-* Ensure the three wires from the DC jack are correct. 
+* Ensure the three wires from the DC jack are correct. In the wire diagram of the entire setup below, the red wire goes to pin #1, the green goes to pin #2 (the common wire), and yellow goes to pin #3. Pin #1 is the shorter pin opposite to pin #3 (which is the longest). Pin #2 is the one on the side that does not have a pin opposite it. Pin #2 is the common/ground pin. Pin #1 is used to drive the wall power from the 9V power supply. Pin #3 is for the battery's power, and connects to the negative terminal of the battery. Pins #2 and #3 ohm out when not plugged in (meaning they short together). If you measure the voltage with GND on pin #2, and Vcc on pin #1 it should read 0V. If you plug in a power supply (or a 9v Battery with a DC plug adapter) it should read 9V. 
+
+[[Source|https://www.amazon.com/gp/product/B01ERPCV1Y/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1]]
 * Seek out help if the unit powers on with just the 9V battery or just the wall power, but not both
 
 ## Schematic
